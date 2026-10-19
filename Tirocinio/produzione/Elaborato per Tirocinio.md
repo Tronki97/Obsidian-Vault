@@ -102,6 +102,8 @@ L'algoritmo si divide in due step principali:
 - _graph embedding_: per ogni nodo del grafo originale si calcola il suo vettore delle feature il quale riflette le connessioni dei nodi all'interno del grafo, Le distanze euclidee tra i vettori codificano quindi la forza di quelle connessioni.
 - _structure abstraction_: si mappano i nodi nelle posizioni dei vertici all'interno di una griglia triangolare regolare. Usando i vettori delle feature ci si assicura che i nodi fortemente connessi vengano collegati regolarmente nella rappresentazione astratta. 
 ![[Pasted image 20260918130506.png|783]]
+Lo scopo principale di questo algoritmo non è quello di generare un layout che permetta di analizzare la rete a livello dei nodi ma piuttosto quello di poter mettere a confronto due reti diverse e notare le differenze.
+![[Pasted image 20261019170710.png|783]]
 ## Algoritmo di Layout per la visualizzazione di una rete cerebrale 
 Ideato in [Spatial-data-driven layouting for brain network visualization](https://www.sciencedirect.com/science/article/pii/S0097849322000668) questo algoritmo è usato per rappresentare le reti cerebrali 3D in un layout _nodo-link_ 2D mantenendone le caratteristiche strutturali, quindi le regioni del cervello anatomicamente adiacenti saranno rappresentate come nodi vicini nel layout 2D e la forma generale del cervello viene riflessa nel layout. 
 ### Input
@@ -132,8 +134,23 @@ L'algoritmo sfrutta l'albero di codifica della rete, che ne cattura la gerarchia
 Una volta ottenuto l'albero si esegue la parte principale dell'algoritmo, ovvero la partizione adattiva della rete dove ci si vuole assicurare che le partizioni riflettano la vera organizzazione della rete selezionando delle comunità dai diversi livelli della gerarchia. Questo Passaggio restituirà dei pesi per ogni arco della rete, da questi pesi si ricavano le forze di _attrazione_ e _repulsione_ dell'algoritmo di layout _FR_ 
 ![[Pasted image 20261016194256.png]]                                                     ![[Pasted image 20261016194314.png]]
 
+# Esecuzione a parità di dataset:
+Un questa sezione si possono notare le differenze visive tra tutti questi algoritmi di layouting, ad eccezion fatta per quello sulla visualizzazione della rete cerebrale, da tenere conto poi che per quanto riguarda l'algoritmo _adjusted spring_ il dataset utilizzato, _Zachary's Karate club_, verrà pre-processato per renderlo una _rete bimodale_, in quanto questo algoritmo può essere applicato solo sulle reti di quel tipo.
 
-
-
-
-
+## Fruchterman-Reingold (FR)
+![[FR_layout.png|427]]
+Layout ottenuto con 500 iterazioni usando la funzione `layout_with_fr()` del pacchetto `igraph` di `R`  
+## Kamada-Kawai 
+![[KK_layout.png|428]]
+Layout ottenuto tramite la funzione `layout_with_kk()` di `igraph` con parametro `maxiter= 5000`
+## Circolare 
+![[circular_layout.png|432]]
+Layout ottenuto tramite la funzione `layout_in_circle()` di `igraph`
+### Precisazione
+I layout successivi sono ottenuti tramite un implementazione, degli algoritmi descritti nei rispettivi paper, sul linguaggio di programmazione `R` in quanto le implementazioni effettive o erano in altri linguaggi o erano del tutto assenti con però una minima descrizione tramite _pseudo-codice_ 
+## Adjusted spring:
+![[adj_spring_layout.png|423]]
+## TrammelGraph 
+![[Risultato_trammel.png|430]]
+## Structural entropy 
+![[Pasted image 20261016194314.png|430]]

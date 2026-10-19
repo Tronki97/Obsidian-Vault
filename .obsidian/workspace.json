@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e43ff479f5c086b9",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tirocinio/produzione/Elaborato per Tirocinio.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,31 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Elaborato per Tirocinio"
-            }
-          },
-          {
-            "id": "61c11878f631fa30",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tirocinio/produzione/Nuovi metodi per Visualizzare le Network data.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Nuovi metodi per Visualizzare le Network data"
+              "title": "Homepage"
             }
           }
         ]
@@ -306,17 +282,21 @@
       "obsidian-spaced-repetition:Rivisita schede": false
     }
   },
-  "active": "e43ff479f5c086b9",
+  "active": "e685526dce0dc2c7",
   "lastOpenFiles": [
-    "Tirocinio/produzione/Pasted image 20261016194057.png",
-    "Tirocinio/produzione/Elaborato per Tirocinio.md",
-    "Tirocinio/produzione/Pasted image 20261016194314.png",
-    "Tirocinio/produzione/Pasted image 20261016194256.png",
-    "Tirocinio/produzione/Pasted image 20261016194211.png",
-    "Tirocinio/produzione/Nuovi metodi per Visualizzare le Network data.md",
-    "Tirocinio/produzione/immagini produzione/Pasted image 20261006171902.png",
-    "Tirocinio/produzione/Risultato_trammel.png",
     "Homepage.md",
+    "Tirocinio/produzione/adj_spring_layout.png",
+    "Tirocinio/produzione/circular_layout.png",
+    "Tirocinio/produzione/KK_layout.png",
+    "Tirocinio/produzione/FR_layout.png",
+    "Tirocinio/produzione/Pasted image 20261019170710.png",
+    "Tirocinio/produzione/Elaborato per Tirocinio.md",
+    "Tirocinio/produzione/Risultato_trammel.png",
+    "Pasted image 20261019163507.png",
+    "Pasted image 20261019161749.png",
+    "Tirocinio/produzione/Pasted image 20261016194314.png",
+    "Tirocinio/produzione/Pasted image 20261016194057.png",
+    "Tirocinio/produzione/Nuovi metodi per Visualizzare le Network data.md",
     "Tirocinio/produzione/come procedere per l'elaborato del tirocinio..md",
     "Tirocinio/Analisi delle corrispondenze.md",
     "Tirocinio/Dati di rete Ego.md",
@@ -328,10 +308,6 @@
     "0-Mostarda/Secondo Anno/Linguaggi di Programmazione.md",
     "3-Terzo anno/Introduzione all'apprendimento automatico/deep learning/Reti neurali.md",
     "3-Terzo anno/Introduzione all'apprendimento automatico/deep learning/Espressività e training dei modelli.md",
-    "Tirocinio/produzione/immagini produzione/Pasted image 20260924160641.png",
-    "Tirocinio/produzione/immagini produzione/Pasted image 20260923180100.png",
-    "Tirocinio/produzione/immagini produzione/Pasted image 20260924132318.png",
-    "Tirocinio/produzione/immagini produzione/Pasted image 20260924125255.png",
     "Tirocinio/produzione/immagini produzione",
     "Tirocinio/produzione/tesi analizzate/CompositeView-Adjusted Spring Layout.pdf",
     "Tirocinio/produzione/tesi analizzate",
