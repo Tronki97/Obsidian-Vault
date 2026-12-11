@@ -56,12 +56,12 @@
             }
           },
           {
-            "id": "4486d308b36eee31",
+            "id": "52f8a47ab5751a63",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Pumping Theorem.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,151 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Grammatiche regolari"
+              "title": "Pumping Theorem"
+            }
+          },
+          {
+            "id": "6b731289a99f950b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Proprietà di chiusura dei linguaggi liberi.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Proprietà di chiusura dei linguaggi liberi"
+            }
+          },
+          {
+            "id": "397b5c28632c40b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Proprietà algoritmiche dei linguaggi regolari.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Proprietà algoritmiche dei linguaggi regolari"
+            }
+          },
+          {
+            "id": "c815095b3c310fcc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Automi finiti deterministici.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Automi finiti deterministici"
+            }
+          },
+          {
+            "id": "6194b025f19ff3c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Fondamenti di contabilità/Fondamenti di calcolabilità.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Fondamenti di calcolabilità"
+            }
+          },
+          {
+            "id": "4486d308b36eee31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Flashcard/Flashcard LdP.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Flashcard LdP"
+            }
+          },
+          {
+            "id": "22d700ea763b7bb8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Proprietà algoritmiche dei linguaggi regolari.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Proprietà algoritmiche dei linguaggi regolari"
             }
           },
           {
@@ -200,7 +344,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -285,7 +429,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
+                "file": "Flashcard/Flashcard LdP.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -300,7 +444,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
+                "file": "Flashcard/Flashcard LdP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -428,7 +572,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 526.5
+    "width": 517.4998779296875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -453,11 +597,16 @@
   },
   "active": "e685526dce0dc2c7",
   "lastOpenFiles": [
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Pumping Theorem.md",
     "Flashcard/Flashcard LdP.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Proprietà di chiusura dei linguaggi liberi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Automi finiti deterministici.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Proprietà algoritmiche dei linguaggi regolari.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Fondamenti di contabilità/Fondamenti di calcolabilità.md",
+    "3-Terzo anno/Informatica teorica/Calcolabilità/Halting problem.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Definire finitamente un linguaggio/Grammatica.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser bottom-up.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Fondamenti di contabilità/Fondamenti di calcolabilità.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica delle espressioni booleane.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica dei comandi.md",
     "0-Mostarda/Secondo Anno/Linguaggi di Programmazione.md",
@@ -474,11 +623,6 @@
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Da exp regolari a NFA equivalenti.md",
     "Flashcard/Flashcard Reti.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Generatori di analizzatori sintattici.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Da DFA a grammatiche regolari.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/MA, interpreti compilatori/Interprete.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser Top-down.md",
-    "Homepage.md",
-    "Tesi/Tesi.md",
     "Tesi",
     "Tirocinio/produzione/Pasted image 20261019170710.png",
     "Tirocinio/produzione/Risultato_trammel_zach.png",

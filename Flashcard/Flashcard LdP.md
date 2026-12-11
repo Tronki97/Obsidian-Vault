@@ -1,3 +1,4 @@
+# Modulo 1
 Definizione di DPDA
 ?
 il DPDA (deterministic push-down Automata) è un particolare tipo di PDA, ovvero una 7-upla $N=(\Sigma, Q, \Gamma, \delta, q_{0}, \bot, F)$, con:
@@ -81,3 +82,118 @@ le grammatiche regolari sono grammatiche libere dove ogni produzione è del tipo
 Qual è la forma delle grammatiche dipendenti da contesto?
 ?
 sono grammatiche con produzione della forma: $\gamma A \delta\to \gamma w \delta$ con $\gamma,\delta \in  (T\cup NT)^{*}$ ed è ammessa $S\to \epsilon$, in sostanza il simbolo $A$ può essere riscritto in $w$ solo se compare nel contesto formato da $\gamma$ e $\delta$ in quelle esatte posizioni.
+
+
+Qual è l'intestazione del Pumping Lemma?
+?
+Se $L$ è un Linguaggio regolare allora: $\exists N>0: \forall z \in L$ con $|z|\ge N, \exists u,v,w$ tali che:
+$z=uvw$, 
+$|uv|\le N$ 
+$|v|\ge 1$
+$\forall k\ge 0, uv^{k}w\in L$
+
+
+Intestazione della negazione del Pumping Lemma
+?
+Se $\forall N >0, \exists z\in L: |z|\ge N$ tale che $\forall u,v,w$ con $z=uvw$, $|uv|\le N$ e $|v|\ge 1$ allora $\exists k >0: uv^{k}w\notin L$ allora $L$ non è regolare 
+
+
+Definizione di halting problem
+?
+L'Halting Problem è il problema in cui si deve decidere in tempo finito se un programma termina o meno su un determinato input. Risulta non calcolabile in quanto stabilisco per assurdo $K(P)=H(P,P)$ ovvero, $K(P)=1$ se il programma termina avendo se stesso come input $K(P)=0$ altrimenti; inoltre definisco $G(P)$ che non termina quando $K(P)=1$ e da 1 quando $K(P)=0$. Nel caso in cui eseguissi $G(G)$ otterrei che $G(G)=1 \iff K(G)=0 \iff G(G)= \ \uparrow$ creando una contraddizione quindi $G$ non può esistere, $K$ non può esistere e quindi $H$ non può esistere.  
+
+
+Definizione di DFA 
+?
+un DFA è una quintupla $N=(\Sigma, Q,\delta, q_{0}, F)$ con 
+$\Sigma$ alfabeto di input
+$Q$ insieme degli stati 
+$\delta$ funzione di transizione 
+$q_{0}$ stato iniziale 
+$F$ insieme di stati finali 
+
+
+come è definita la funzione di transizione in un DFA?
+?
+la funzione di transizione di un DFA è:
+$\delta: Q \times \Sigma \to Q$ 
+non deve ammettere transizioni con input $\epsilon$:
+$\forall q\in Q \delta(q,\epsilon)=\emptyset$ 
+inoltre l'insieme delle mosse possibili per ogni simbolo di ingresso è sempre un singoletto 
+$\forall a\in \Sigma, \forall q\in Q, \exists q'\in Q: \delta(q,a)=\{q'\}$
+
+
+Se si volesse passare da DFA a NFA come dovrebbe cambiare la funzione di transizione?
+?
+deve poter ammettere la stringa vuota come input insieme ad un altro stato Inoltre il risultato deve essere un sottoinsieme di $Q$  
+$\delta: Q\times (\Sigma\cup \{\epsilon\})\to P(Q)$
+
+
+Per quali operazioni sono chiusi i linguaggi regolari?
+?
+I linguaggi regolari sono chiusi per: Unione, concatenazione, ripetizione, complementazione e intersezione.
+
+
+Come si dimostra che i linguaggi regolari sono chiusi per Unione?
+?
+siano $L_{1}$ e $L_{2}$ linguaggi regolari, quindi $\exists s_{1},s_{2}$ che li descrivono: $L_{1}=L[s_{1}]$ e $L_{2}=L[s_{2}]$, se si combinano le due espressioni con l'operatore di disgiunzione $s_{1} | s_{2}$ si avrà che $L[s_{1} |s_{2}]=L_{1} \cup L_{2}$ 
+
+
+Quali operazioni chiuse sui linguaggi Regolari si dimostrano tramite le espressioni regolari?
+?
+Usando le espressioni regolari si può dimostrare che i linguaggi regolari sono chiusi su Unione, concatenazione e ripetizione.
+
+
+Come si può dimostrare che i Linguaggi regolari sono chiusi su Complementazione?
+?
+Se $L$ è regolare esiste un DFA $M$ che lo riconosce; si può quindi costruire il DFA complementare $\overline{M}$ identico a $M$ ma con stati finali e non invertiti, in questo modo $\overline{M}$ riconosce $\overline{L}=\Sigma^{*} - L$ ed essendo $\overline{M}$ un DFA significa che il linguaggio da lui riconosciuto è regolare 
+
+
+Come si può dimostrare che i Linguaggi regolari sono chiusi su Intersezione?
+?
+Si può usare la legge di De Morgan, siano $L_{1}$ e $L_{2}$ linguaggi regolari; $L_{1}\cap L_{2}=\overline{\overline{L_{1}}\cup \overline{L_{2}}}$, per la chiusura sulla complementazione so che $\overline{L_{1}}$ e $\overline{L_{2}}$ sono regolari, e per la chiusura sull'unione so che anche $\overline{L_{1}}\cup \overline{L_{2}}=L_{3}$ lo è, quindi $\overline{L_{3}}=L_{1} \cap L_{2}$ sarà regolare a sua volta. 
+
+
+I linguaggi Liberi sono chiusi per intersezione?
+?
+Non sono chiusi per intersezione, basta prendere due linguaggi liberi:
+$L_{1}=\{a^{n}b^{n}c^{m}|n,m\ge 0\}$ e $L_{2}=\{a^{m}b^{n}c^{n}|n,m\ge 0\}$ la cui intersezione risulta:
+$L_{1}\cap L_{2}=\{a^{n}b^{n}c^{n}|n\ge 0\}$ che non è libero secondo il pumping theorem 
+
+
+Che cos'è Lex e come lo si usa?
+?
+Lex è un generatore di analizzatori lessicali; prende in input un `file.l` che contiene un insieme di regole; produce in output un file sorgente in `c` `lex.yy.c` che implementa il DFA riconoscitore del linguaggio; il file `C` viene compilato e si ottiene un eseguibile, il quale prende in input il testo da analizzare e restituisce in output una lista di token corrispondenti ai lessemi riconosciuti 
+
+
+Come è organizzato un file `.l`?
+?
+è diviso in 3 sezioni:
+_Dichiarazioni_: definizioni e dichiarazioni iniziali 
+_Regole_: Coppie pattern-azione; in caso di ambiguità Lex sceglie il pattern più lungo e a parità di lunghezza quello scritto prima 
+_funzioni ausiliarie_: eventuali funzioni in C di supporto richiamate dalle azioni nella sezione regole. 
+
+
+Qual è l'item $LR(1)$ di partenza di un automa canonico $LR(1)$?
+?
+è $[S'\to .S, {\$}]$ in quanto si necessita di un nuovo simbolo iniziale alla grammatica chiamato $S'$ con la regola $S'\to S$
+
+
+Come si costruisce un automa canonico $LR(1)$?
+?
+si effettua la costruzione per sottoinsiemi dall'NFA $LR(1)$, per prima cosa si costruisce l'NFA avente come stati gli item $LR(1)$ della grammatica aumentata e $[S'\to .S, {\$} ]$ sarà lo stato iniziale. dallo stato $[A\to \alpha .X\beta, a]$ si crea una transizione con etichetta $X$ verso $[A\to \alpha X.\beta, a]$ e $\forall X\in NT$ e regola $X\to \gamma$ si aggiunge una transizione $\epsilon$ verso $[X\to .\gamma, b]$ $\forall b\in First(\beta a)$. A questo NFA si applica la costruzione per sottoinsiemi e si ottiene DFA. 
+
+
+Per le produzioni per $S$ come si calcola il simbolo di look-ahead?
+?
+è il simbolo ${\$}$ ottenuto applicando la closure all'item $LR(1)$ iniziale  
+
+
+Come si calcola generalmente il simbolo di look-ahead?
+?
+Il simbolo di look-ahead associato ai nuovi item $[X\to .\gamma,b]$ è dato da: $b\in First(\beta a)\subseteq T\cup \{\$\}$
+in sostanza si calcola $First(\beta)$ su ciò che segue $X$ nella produzione attuale.
+Se $\beta$ non è annullabile i nuovi look-ahead sono i simboli terminali di $First(\beta)$
+Se $\beta$ è annullabile oltre ai terminali di $First(\beta)$ si aggiunge il look-ahead $a$ ereditato dall'item precedente 
+
+# Modulo 3

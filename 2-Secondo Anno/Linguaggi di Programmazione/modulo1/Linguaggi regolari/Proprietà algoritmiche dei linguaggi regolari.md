@@ -63,7 +63,7 @@ data: "`2024-10-15 19:10`"
 		- Intersezione
 	- ## Dim:
 		- le prime 3 si dimostrano dal fatto che: se $L_{1}$ e $L_{2}$ sono regolari allora $\exists s_{1}, s_{2}$ [[Linguaggi regolari ed elementi costruttivi#^808f0a||regex]] tali che:
-			- $$L_{1}=\scr L \mathbf{[s_{1}]},\mathbf{L_{2}=}L \mathbf{[s_{2}]}$$ 
+			- $$L_{1}= L \mathbf{[s_{1}]},\mathbf{L_{2}=}L \mathbf{[s_{2}]}$$ 
 			- E facendo le prime 3 operazioni si dimostra
 		- la 4 si dimostra usando un [[Automi finiti deterministici||DFA]] $M$, col quale si costruisce il suo complementare $\overline{M}$ (ottenuto avendo come stati finali $Q - F$) 
 		- La 5 deriva dalla legge di De Morgan
