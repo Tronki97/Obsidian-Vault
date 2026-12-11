@@ -6,7 +6,7 @@ data: "`2024-10-08 18:13`"
 ---
 - # Teorema:
 	- data una [[Linguaggi regolari ed elementi costruttivi#^aca36f||espressione regolare]] $S$  posso costruire un [[Automi finiti non deterministici||NFA]] $N[S]$ tale che:
-		- $$L[N[S]]=\scr{L}\mathbf{[S]}$$
+		- $$L[N[S]]={L}\mathbf{[S]}$$
 	- ovvero gli NFA riconoscono tutti i [[Linguaggi regolari ed elementi costruttivi#^55c05a|linguaggi regolari]]
 - # Dim:
 	- per induzione sulla [[Sintassi concreta e astratta#^ec88f9||sintassi astratta]] dell'espressione $S$
@@ -16,7 +16,7 @@ data: "`2024-10-08 18:13`"
 	- ## Casi vari:
 		- $S=\emptyset$     
 			- ![[Pasted image 20241008183533.png]]
-			- si osserva che $\scr L \mathbf{[\emptyset]=\emptyset=L[N[S]]}$
+			- si osserva che $\scr {L} \mathbf{[\emptyset]=\emptyset=L[N[S]]}$
 		- $S=\epsilon$
 			- ![[Pasted image 20241008183654.png]]
 			- si osserva che $\scr L \mathbf{[\epsilon]=\{\epsilon\}=L[N[S]]}$ 

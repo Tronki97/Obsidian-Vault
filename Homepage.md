@@ -102,8 +102,8 @@ SORT file.ctime DESC
 	- Voto: 30
 	- Tentativi: 1
 - [[Laboratorio di Making]]
-	- [ ] Passato
-	- Voto:
-	- Tentativi: 
+	- [x] Passato
+	- Voto: 27
+	- Tentativi: 1
 
 

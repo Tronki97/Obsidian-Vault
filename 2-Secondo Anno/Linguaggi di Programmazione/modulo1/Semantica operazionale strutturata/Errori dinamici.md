@@ -14,6 +14,7 @@ date: 2024-10-02
 	- $exec: Com \times Store- o\to Store\cup \{err\}$  
 	- ### Regola per generare "errore"
 		- ![[Pasted image 20241002215613.png]]
+		- quindi ci si ferma su una configurazione _non finale_ avendo quindi un errore.
 	- ### Regole per propagare l'errore(in $Exp$)
 		- ![[Pasted image 20241002215653.png]]
 	- ### Regole per propagare l'errore(in $Bexp$)

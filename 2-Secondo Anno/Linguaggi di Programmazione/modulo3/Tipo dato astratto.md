@@ -199,7 +199,7 @@ data: "`2025-05-07 11:42`"
 				- #### Early binding:
 					- Si usano le informazioni statiche per legare il nome al significato.
 				- #### Late binding: ^b44058
-					- Le info sono disponibili sono a tempo di esecuzione.
+					- Le info sono disponibili solo a tempo di esecuzione.
 			- ### Metodi statici:
 				- Alcuni linguaggi li forniscono come modo _per indicare i metodi che il compilatore può risolvere staticamente_ perché indipendenti dagli stati e dalla classe effettiva di un dato oggetto.
 				- Non è possibile farne l'override o overload, ma lo shadowing si accoppiandoli con il sottotipaggio 

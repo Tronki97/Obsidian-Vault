@@ -27,7 +27,7 @@ data: "`2025-08-20 18:08`"
 		- Viene copiato da YACC nel suo output in modo da precedere la definizione della funzione che effettivamente farà l' [[Analisi sintattica]]
 	- ## Definizioni:
 		- Contiene dichiarazioni di simboli usati nella descrizione della grammatica come i _nomi di token, condivisioni con lex_
-		- In questa sezione si può dichiarare la precdenza e l'associatività di alcuni terminali/operazioni
+		- In questa sezione si può dichiarare la precedenza e l'associatività di alcuni terminali/operazioni
 	- ## Regole:
 		- Una produzione della forma:
 			- $NT \to corpo_{1}\ |\ ...\ |\ corpo_{k}$

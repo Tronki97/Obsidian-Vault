@@ -43,7 +43,7 @@ data: "`2025-08-19 12:55`"
 			- ![[Pasted image 20250820160721.png]]
 			- Quindi $L(G_{1})=L(G_{2})$ che è un linguaggio $LR(0)$
 	- ## Teoremi:
-		- 1) un linguaggio è [[Linguaggio libero deterministico||libero deterministico]] sse p generato da una grammatica $LR(k)$ per qualche $k\ge0$
+		- 1) un linguaggio è [[Linguaggio libero deterministico||libero deterministico]] sse è generato da una grammatica $LR(k)$ per qualche $k\ge0$
 		- 2) un linguaggio è libero deterministico sse è generato da una grammatica $SLR(1)$
 		- 3) I linguaggi generati da grammatiche $LL(k)$ sono strettamente contenuti nei linguaggi generati da grammatiche $SLR(1)$, $\forall k\ge0$
 		- ![[Pasted image 20250820161212.png]]

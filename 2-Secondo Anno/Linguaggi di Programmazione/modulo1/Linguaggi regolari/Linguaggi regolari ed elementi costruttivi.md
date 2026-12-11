@@ -74,8 +74,8 @@ date: 2024-10-03
 		- ovvero sono equivalenti e denotano lo stesso linguaggio. 
 	- ## Leggi:
 		- $\emptyset^{*}\simeq \epsilon$
-		- $r\ |\ \varnothing \simeq r​$
-		- $r \cdot \varnothing \simeq \varnothing \simeq \varnothing \cdot r​$
+		- $r\ |\ \emptyset \simeq r​$
+		- $r \cdot \emptyset \simeq \emptyset \simeq \emptyset \cdot r​$
 		- $(\epsilon\ |\ r)^* \simeq r^*​$
 		- $(r^*s^*)^* \simeq (r\ |\ s)^*​$ 
 		- ![[Pasted image 20241005195400.png|671]]

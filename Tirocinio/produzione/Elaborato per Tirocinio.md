@@ -1,5 +1,5 @@
 # Introduzione alle network data 
-Per Network data sono un insieme di informazioni che riguardano delle entità definite come _nodi_ di questa rete, le informazioni che li riguardano sono attributi singoli del nodo (come nome, cognome, età se si parla di una persona) e i collegamenti con altri nodi appartenenti alla rete.
+Con Network data si intende un insieme di informazioni che riguardano delle entità definite come _nodi_ di questa rete, le informazioni che li riguardano sono attributi singoli del nodo (come nome, cognome, età se si parla di una persona) e i collegamenti con altri nodi appartenenti alla rete.
 Lo scopo per cui vengono utilizzate principalmente è quello di rappresentare relazioni tra varie entità (nodi) e svolgendo quella che viene chiamata _network analysis_ trarre conclusioni che riguardino la struttura della rete, come possa essersi formata per essere così, ecc...
 # Tipologie di reti e sottostrutture
 ## Reti Ego-alter 

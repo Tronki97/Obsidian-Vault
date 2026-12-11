@@ -33,19 +33,19 @@ data: "`2025-04-02 11:17`"
 			- Con la _type-safety_ si possono anche avere dei controlli a run-time che rilevano operazioni non consentite nell'ambito dei tipi che formano gli operandi e che quando accadono generano errori o sollevano eccezioni.
 	- ## Supporto implementazione:
 		- Nei linguaggi _safe_: Utile anche per velocizzare un programma siccome si aggiungono controlli a _compile time_ invece di farli a _run-time_.
-		- Inoltre sapendo i valori limite di questi tipi so già dall’inizio quanta memoria allocare per ogni variabile di un determinato tipo.
+		- Inoltre sapendo i valori limite di questi tipi, so già dall’inizio _quanta memoria allocare_ per ogni variabile di un determinato tipo.
 	- ## Altre applicazioni:
 		- Usati nella sicurezza per le reti
 		- Si usano algoritmi di controllo dei tipi in strumenti di analisi dei programmi diversi da [[Struttura di un compilatore|compilatori]] 
 		- Usati nei database ad esempio sotto forma di _document type definitions_ (XML, JSON)
 	- ## Tipaggio statico e dinamico:
 		- ### Statico: ^f40f7a
-			- Detto così se è possibile controllare i tipi sul testo del programma senza eseguirlo quindi eliminando dal codice generato le annotazioni di tipo (a meno che il run-time non necessiti di informazioni a livello dei tipi)
+			- _Detto così se è possibile controllare i tipi sul testo del programma senza eseguirlo_ quindi eliminando dal codice generato le annotazioni di tipo (a meno che il run-time non necessiti di informazioni a livello dei tipi)
 			- Inoltre elimina tutti i controlli a run-time.
 		- ### Dinamico: ^437fb2
 			- Il controllo viene effettuato durante l’esecuzione del programma e ciò richiede che ogni valore abbia un descrittore di Esecuzione che ne specifichi il tipo e che, a ogni operazione, il _runtime_ verifichi Che il programma esegua operazioni solo su operandi del tipo corretto e ciò rallenta di molto l’esecuzione del programma.
-		- Quindi la scelta del tipaggio di un linguaggio è influenzata dalla correttezza, le prestazioni e l'espressività del programma.
-		- Il tipaggio statico è si più veloce ma potrebbe portare ad errori che non verrebbero sollevati dal tipaggio dinamico un es:
+		- Quindi la scelta del _tipaggio_ di un linguaggio è _influenzata_ dalla _correttezza_, le _prestazioni_ e l'_espressività_ del programma.
+		- Il tipaggio statico è si più veloce, ma potrebbe portare ad errori che non verrebbero sollevati dal tipaggio dinamico un es:
 			- ![[Pasted image 20250826115001.png]]
 			- Il quale verrebbe rifiutato dal _type-checking_, ciò è dovuto all'indecidibilità dei programmi ([[Fondamenti di calcolabilità#^001a9b|terminazione]]) che rende impossibile sapere quale ramo  verrà eseguito o meno e ciò costringe il _type-checking_ a considerare tutti i possibili stati di calcolo.   
 	- ## Inferred typing:

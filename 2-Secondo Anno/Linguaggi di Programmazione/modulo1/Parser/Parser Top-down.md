@@ -86,7 +86,7 @@ data: "`2024-11-07 12:01`"
 	- ## Teorema per grammatiche LL(1):
 		- $G$ è una grammatica $LL(1) \iff$ $\forall$ coppia di produzioni distinte con la stessa testa $A\to \alpha\ |\ \beta$ ho che:
 			- $First(\alpha)\cap First(\beta)=\emptyset$ 
-			- $\epsilon \in First(\alpha) \implies First(\beta)\cap First(A)=\emptyset$
+			- $\epsilon \in First(\alpha) \implies First(\beta)\cap Follow(A)=\emptyset$
 			- $\epsilon \in First(\beta) \implies First(\alpha)\cap Follow(A)=\emptyset$ 
 		- ### Dim:
 			- Se $G$ è $LL(1)$ allora la tabella di parsing è deterministica e quindi ogni casella contiene al più una produzione.

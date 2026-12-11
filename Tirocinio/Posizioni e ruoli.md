@@ -1,6 +1,5 @@
 ---
 tags:
-  - TODO
 aliases:
   - analisi ruoli
   - hierarchical clustering

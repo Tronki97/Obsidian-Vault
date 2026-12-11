@@ -100,7 +100,7 @@ data: "`2024-10-19 16:41`"
 	- ![[Pasted image 20241022173416.png]]
 		- $S$ simbolo iniziale della pila 
 		- e questo PDA riconosce solo per pila vuota 
-- # Teorema 2:
+- # Teorema 2: (linguaggio riconosciuta da un PDA)
 	- sia $L$ un linguaggio e N un $PDA$ 
 		- $$L\in \mathbf{Linguaggi \ liberi} \iff \exists N: L = L[N] \vee L = P[N]$$
 			- ovvero un linguaggio $L$ è libero da contesto sse è _accettato_ da un PDA 

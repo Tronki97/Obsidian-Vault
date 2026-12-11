@@ -35,7 +35,7 @@ data: "`2025-04-23 11:34`"
 		- Serve quindi fare un _indirizzamento(dispatch)_ all’implementazione che si intende usare, di solito lo si fa in maniera statica (_in fase di compilazione_).
 		- Si può anche fare dinamico una volta che si ha l’informazione.
 	- ## Sottotipaggio (subtyping):
-		- Ci norma il comportamento di tutti i tipi compongono il nostro sistema di tipi stabilendo relazioni da-astratto-a-specifico.
+		- Ci norma il comportamento di tutti i tipi che compongono il nostro sistema di tipi, stabilendo relazioni da-astratto-a-specifico.
 		- Quando viene dato un tipo più specifico di quello che viene richiesto in quanto la richiesta poteva non essere completa.
 		- è una relazione binaria che si indica con $<:$ 
 			- $A<:B$ significa che il tipo $A$ _è un sottotipo_ di $B$.
@@ -54,7 +54,7 @@ data: "`2025-04-23 11:34`"
 		- ### Covarianza e controvarianza: ^13824c
 			- Legato a consumo e produzione.
 			- Consumo (Input) _covarianza_ produzione (output) _controvarianza_ per quanto riguarda le funzioni. 
-				- I tipi [[Tipi base#^768bf2|funzione]] in consumo sono _controvarianti_ rispetto al tipo di riferimento, per esempio: `A2B <: D2B` (i quali danno lo stesso output ovvero un `bool`) sono in relazione controvariante rispetto a `Dog<:Animal` perché si può sostituire `D2B` a cui il contesto si aspetta di fornire un `Dog`, con `A2B` che usa meno info.
+				- I tipi [[Tipi base#^768bf2|funzione]], in consumo, sono _controvarianti_ rispetto al tipo di riferimento, per esempio: `A2B <: D2B` (i quali danno lo stesso output ovvero un `bool`) sono in relazione controvariante rispetto a `Dog<:Animal` perché si può sostituire `D2B` a cui il contesto si aspetta di fornire un `Dog`, con `A2B` che usa meno info.
 					- ![[Pasted image 20250827163438.png]]
 				- Per quanto riguarda in _produzione_ (ovvero quando il contesto si aspetta una funzione da cui avere un valore di _output_) sono _covarianti_; ad esempio `U2D<:U2A` hanno una relazione _covariante_ rispetto a  `Dog<:Animal` perché si può sostituire `U2D` che produce un `Dog` a `U2A` da cui il contesto si aspetta di ricevere un `Animal`.
 					- ![[Pasted image 20250827163812.png]]

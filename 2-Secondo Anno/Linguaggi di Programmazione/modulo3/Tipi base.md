@@ -53,7 +53,7 @@ data: "`2025-04-02 12:55`"
 	- ## Enumerazione:
 		- Insieme finito di costanti ciascuna con un proprio nome 
 		- Le operazioni disponibili sugli `enum` sono il _confronto_, ottenere tutti i valori o passare da uno all'altro.
-		- Gli `enum` aiutano la leggibilità visto che i nomi di per se sono una forma di auto-documentazione inoltre permettono al [[tipi nei linguaggi di programmazione#^5b2524|type-checking]] di verificare che una variabile di tipo enumerazione assuma esattamente dei valori specifici che ritengo come corretti.
+		- Gli `enum` aiutano la leggibilità visto che i nomi di per se sono una forma di auto-documentazione, inoltre permettono al [[tipi nei linguaggi di programmazione#^5b2524|type-checking]] di verificare che una variabile di tipo enumerazione assuma esattamente dei valori specifici che ritengo come corretti.
 	- ## Tipi estensionali e intensionali:
 		- Gli `interi` rispetto agli `enum` sono definiti in modo _intensionale_ ovvero tramite predicati che definiscono la loro appartenenza ad alcuni domini di valori possibili. Mentre gli `enum` sono definiti in maniera _estensionale_ ovvero elencando tutti i possibili abitanti di quel tipo.
 		- ## Intensionali: 
@@ -71,7 +71,7 @@ data: "`2025-04-02 12:55`"
 			- Quella più semplice è quella di selezionare un elemento attraverso l’indice dell’array.
 				- I linguaggi [[tipi nei linguaggi di programmazione#^75d594|safe]] si assicurano che quando si accede ad uno o più elementi di quell’array non si esca dai confini delimitati dalla dimensione effettiva. 
 			- Poi ci sono, in alcuni linguaggi, operazioni di assegnazione, confronto e aritmetiche che però necessitano che tutti gli array confrontati abbiano la stessa dimensione.
-		- In alcuni linguaggi come [[Java]] gli array sono inizializzati a run-time e messi sull’ [[Heap]] vengono definiti _dinamici_ e hanno dimensione “variabile”.
+		- In alcuni linguaggi come [[Java]] gli array sono inizializzati a run-time e messi sull’ [[Heap]], vengono definiti _dinamici_ e hanno dimensione “variabile”.
 		- ### Ordinamento:
 			- Negli array multidimensionali ci sono vari modi di ordinamento dei valori.
 			- #### Row-major:
@@ -84,8 +84,8 @@ data: "`2025-04-02 12:55`"
 		- ### Forma:
 			- Il _numero di dimensioni_ e gli _intervalli_ la determinano.
 			- è importante decidere quando _fissare la forma di un array_.
-			- Se la forma è _fissa_ la si può definire in fase di compilazione e in questo caso lo si può memorizzare sullo stack frame del blocco che porta la sua definizione, in questo modo si conosce la dimensione necessaria per memorizzare l'array(_ofsett tra il primo e l'ultimo elemento_).
-			- _quando definiamo la forma durante l'elaborazione della dichiarazione_ si conoscerà la dimensione dell'array quando il [[Controllo]] raggiunge la dichiarazione dell'array e quindi sapere se la dimensione dipende dal valore di una variabile. Lo si può comunque allocare sullo stack frame del blocco che ne contiene la definizione ma non si potrà preallocare in modo sicuro lo spazio in quanto non so la dimensione effettiva dell'array.
+			- Se la forma è _fissa_ la si può definire in fase di compilazione e in questo caso lo si può memorizzare sullo stack frame del blocco che porta la sua definizione, in questo modo si conosce la dimensione necessaria per memorizzare l'array(_offset tra il primo e l'ultimo elemento_).
+			- _quando definiamo la forma durante l'elaborazione della dichiarazione_ si conoscerà la dimensione dell'array quando il [[Controllo]] raggiunge la dichiarazione dell'array e quindi sapere se la dimensione dipende dal valore di una variabile. Lo si può comunque allocare sullo stack frame del blocco che ne contiene la definizione ma non si potrà pre-allocare in modo sicuro lo spazio in quanto non so la dimensione effettiva dell'array.
 				- Per ovviare a questo problema si usa l' [[Heap]] e si memorizza nel frame il puntatore all'inizio della regione di memoria.
 			- Altrimenti si potrebbero avere _array dinamici_ la cui forma cambia in fase di esecuzione.
 		- ___Stride___: permette di fare i calcoli in base al rank degli array su cui va ad agire.
@@ -153,19 +153,19 @@ data: "`2025-04-02 12:55`"
 		- è un tipo composto, prendo per esempio un array e lo lego ad un tipo base ed ha operatori binari.
 			- Quelli più comuni sono _coppie, tuple, record, varianti_.
 		- La grandezza è fissata.
-		- ## Coppie e tuple:
+		- ### Coppie e tuple:
 			- Dati due tipi $A,B$,
 			- La forma più semplice del tipo prodotto e il tipo $A \times B$ rappresentano tutte le combinazioni dei valori in $A$ e $B$
 			- Per farne l’accesso si vanno a controllare i vari elementi dentro a questo insieme.
-		- ## record:
+		- ### record:
 			- Non c’è una differenza posizionale negli elementi ma si danno dei nomi ad ogni elemento (come le [[Strutture]] in C).
 			- ![[Pasted image 20250826142828.png]]
 			- L'ordine dei campi potrebbe essere significativo e venire seguito nella loro rappresentazione in memoria, ad esempio memorizzando i campi in posizioni contigue anche se l'allineamento può portare spazi vuoti tra i campi.
 			- Da notare come _Rust_ obblighi a dover mettere sempre dei valori predefiniti nei posti mancanti.
-		- ## Pattern matching:
+		- ### Pattern matching:
 			- Serve destrutturare certi tipi strutturati creati da tipi prodotto. Il _pattern matching_ controlla e individua elementi specifici rispetto ad un certo schema 
 			- ![[Pasted image 20250826143212.png]] 
-		- ## Tipi Ricorsivi:
+		- ### Tipi Ricorsivi:
 			- Si impone una struttura di codice che può chiamare se stessa per definire il tipo ricorsivo usando i _Tipi prodotto_ _record:
 				- ![[Pasted image 20250410133109.png]]
 	- ## Tipi somma: ^8d169e
@@ -199,6 +199,5 @@ data: "`2025-04-02 12:55`"
 				- $S=\{1,2,3\}$ e $T=\{f,t\}$ il numero di possibili $g: S\to T$ è $2^{3}$:
 					- $$((f,f,f), (t,f,f),(t,t,f),(f,t,f),...,(t,t,t))$$
 		- Tutto ciò è possibile considerando che $2:=\{0,1\}$ e $\wp(S)$ sia descritto dalle funzioni $f_{0}=\{(1,0),(2,0),(3,0)\}=\emptyset$, $f_{1}=\{(1,1),(2,0),(3,0)\}=\{1\}$,..., $f_{8}=\{(1,1),(2,1),(3,1)\}=\{1,2,3\}$
-- # 
 - # Link Utili:
 	- 

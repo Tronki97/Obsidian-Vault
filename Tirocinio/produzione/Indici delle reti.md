@@ -1,6 +1,5 @@
 ---
 tags:
-  - TODO
   - produzione
 aliases:
 data: "`2026-09-09 12:31`"

@@ -30,8 +30,177 @@
               "icon": "lucide-file",
               "title": "Homepage"
             }
+          },
+          {
+            "id": "7a6c0e543288e5d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Flashcard/Flashcard LdP.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Flashcard LdP"
+            }
+          },
+          {
+            "id": "4486d308b36eee31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Grammatiche regolari"
+            }
+          },
+          {
+            "id": "54a21b0e50277960",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Definire finitamente un linguaggio/Grammatica.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Grammatica"
+            }
+          },
+          {
+            "id": "21b99013dfabc8c0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica dei comandi.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Semantica dei comandi"
+            }
+          },
+          {
+            "id": "3a7d8dea7f89da29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica operazionale strutturata.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Semantica operazionale strutturata"
+            }
+          },
+          {
+            "id": "8fb59b81b0d8264c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0-Mostarda/Secondo Anno/Linguaggi di Programmazione.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Linguaggi di Programmazione"
+            }
+          },
+          {
+            "id": "aa612dc44124f6b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser bottom-up.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Parser bottom-up"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -65,12 +234,12 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "NFA",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "Ricerca"
@@ -90,7 +259,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 246.71250915527344
   },
   "right": {
     "id": "e2f8231889bb1b44",
@@ -116,7 +285,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tirocinio/produzione/Nuovi metodi per Visualizzare le Network data.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -131,7 +300,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Homepage.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -284,51 +453,52 @@
   },
   "active": "e685526dce0dc2c7",
   "lastOpenFiles": [
-    "Homepage.md",
-    "Tirocinio/produzione/adj_spring_layout.png",
-    "Tirocinio/produzione/circular_layout.png",
-    "Tirocinio/produzione/KK_layout.png",
-    "Tirocinio/produzione/FR_layout.png",
-    "Tirocinio/produzione/Pasted image 20261019170710.png",
-    "Tirocinio/produzione/Elaborato per Tirocinio.md",
-    "Tirocinio/produzione/Risultato_trammel.png",
-    "Pasted image 20261019163507.png",
-    "Pasted image 20261019161749.png",
-    "Tirocinio/produzione/Pasted image 20261016194314.png",
-    "Tirocinio/produzione/Pasted image 20261016194057.png",
-    "Tirocinio/produzione/Nuovi metodi per Visualizzare le Network data.md",
-    "Tirocinio/produzione/come procedere per l'elaborato del tirocinio..md",
-    "Tirocinio/Analisi delle corrispondenze.md",
-    "Tirocinio/Dati di rete Ego.md",
-    "Tirocinio/Coesione e Comunità nelle reti.md",
-    "Tirocinio/Diadi e triadi.md",
-    "Tirocinio/produzione/Indici delle reti.md",
-    "Tirocinio/Reti a due modalità.md",
-    "Domande.md",
+    "Flashcard/Flashcard LdP.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Definire finitamente un linguaggio/Grammatica.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser bottom-up.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Fondamenti di contabilità/Fondamenti di calcolabilità.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica delle espressioni booleane.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica dei comandi.md",
     "0-Mostarda/Secondo Anno/Linguaggi di Programmazione.md",
-    "3-Terzo anno/Introduzione all'apprendimento automatico/deep learning/Reti neurali.md",
-    "3-Terzo anno/Introduzione all'apprendimento automatico/deep learning/Espressività e training dei modelli.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica operazionale strutturata.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Tipo dato astratto.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Tipi polimorfi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/(LLD) Linguaggi liberi deterministici/Semplificare le Grammatiche.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Top-down Parsing.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo3/algebra dei tipi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Bottom-up parsing.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Descrivere un linguaggio/Lessico e linguaggio formale.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/minimizzazione.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Equivalenza o indistinguibilità degli stati.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Da exp regolari a NFA equivalenti.md",
+    "Flashcard/Flashcard Reti.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Generatori di analizzatori sintattici.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Da DFA a grammatiche regolari.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/MA, interpreti compilatori/Interprete.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser Top-down.md",
+    "Homepage.md",
+    "Tesi/Tesi.md",
+    "Tesi",
+    "Tirocinio/produzione/Pasted image 20261019170710.png",
+    "Tirocinio/produzione/Risultato_trammel_zach.png",
+    "Tirocinio/produzione/circular_layout_zach.png",
+    "Tirocinio/produzione/adj_spring_layout_zach.png",
+    "Tirocinio/produzione/KK_layout_zach.png",
+    "Tirocinio/produzione/FR_layout_zach.png",
+    "Tirocinio/produzione/Pasted image 20261016194256.png",
+    "Tirocinio/produzione/Pasted image 20261016194314.png",
+    "Tirocinio/produzione/Pasted image 20261016194211.png",
+    "Tirocinio/produzione/Pasted image 20261016194057.png",
     "Tirocinio/produzione/immagini produzione",
     "Tirocinio/produzione/tesi analizzate/CompositeView-Adjusted Spring Layout.pdf",
     "Tirocinio/produzione/tesi analizzate",
-    "Tirocinio/Misure chiave delle reti.md",
     "Tirocinio/produzione",
     "Tirocinio/Algoritmi di visualizzazione.R",
-    "Tirocinio/Dati di rete.md",
-    "Tirocinio/Centralità e gerarchia di una rete.md",
-    "Tirocinio/Modelli statistici per le reti.md",
-    "Tirocinio/Posizioni e ruoli.md",
-    "2-Secondo Anno/Calcolo della probabilità e statistica/Calcolo combinatorio.md",
-    "Tirocinio/Dati di rete mancanti.md",
     "Tirocinio",
-    "3-Terzo anno/Ingegneria del software/software development/sviluppo di un sistema software in python.md",
     "Pasted image 20260827185318.png.~tmp",
     "latexsheet-a4.pdf",
-    "1-Primo Anno/Algoritmi e strutture dati/Modulo2/Grafi/Grafi.md",
-    "3-Terzo anno/computational statistics/Ottimizzazione di MonteCarlo.md",
-    "0-Mostarda/Secondo Anno/Calcolo delle probabilità e statistica.md",
     "1-Primo Anno/Algebra e geometria/Domande_Teoria_AG_Inf.pdf",
-    "3-Terzo anno/Fondamenti di cybersecurity/laboratorio",
     "Senza nome.canvas",
     "Untitled.canvas",
     "template/Senza nome.canvas",
