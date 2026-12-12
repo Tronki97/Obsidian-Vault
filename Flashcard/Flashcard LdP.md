@@ -196,4 +196,90 @@ in sostanza si calcola $First(\beta)$ su ciò che segue $X$ nella produzione att
 Se $\beta$ non è annullabile i nuovi look-ahead sono i simboli terminali di $First(\beta)$
 Se $\beta$ è annullabile oltre ai terminali di $First(\beta)$ si aggiunge il look-ahead $a$ ereditato dall'item precedente 
 
+
+Cos'è un Compilatore?
+?
+Un compilatore $C_ {L,L_{O}}$ è un programma che realizza una funzione $P^{L}\to P^{L_{O}}$
+
+
+Quando un Compilatore si dice corretto?
+?
+Un compilatore si dice corretto quando a parità di input per entrambi i programmi si deve ottenere lo stesso output ovvero: sia $P_{L}$ un programma scritto nel linguaggio $L$ e $P^{L_{O}}$ un programma ottenuto compilando $P^{L}$ con il compilatore $C_{L, L_{O}}$ allora $\forall Input\in D$ $P^{L}(Input)=P^{L_{O}}(Input)$ 
+
+
+Che cos'è una macchina intermedia?
+?
+Una macchina intermedia viene utilizzata nell'implementazione reale dei linguaggi di programmazione dove si compila il linguaggio ad alto livello $L$ in quello della macchina intermedia $L_{M_{i}}$ invece di tradurlo direttamente in quello della macchina ospite $M_{O}$ 
+
+
+Di solito cos’è che si compila e si interpreta nei linguaggi? Cioè quali tipi di
+primitive vengono compilate o interpretate? Per esempio, un for verrebbe di
+solito compilato o interpretato?
+?
+Normalmente un costrutto `for` verrebbe compilato...
+
+
+Qual è la definizione di macchina fisica?
+?
+Una macchina Fisica è composta dal suo hardware ed esiste per eseguire il proprio linguaggio detto linguaggio macchina 
+
+
+Che differenza c’è fra il linguaggio macchina fisica e il linguaggio macchina di Java? 
+?
+Il linguaggio macchina fisica può essere eseguito solo sulla sua macchina avendo quindi nessuna flessibilità con però la massima velocità possibile; Il linguaggio della JVM è il linguaggio di una macchina astratta intermedia realizzato sulla macchina Ospite, questo programma viene prima compilato in Bytecode e poi interpretato dalla JVM, in questo modo c'è alta flessibilità ma con una minore velocità 
+
+
+Quali sono le primitive di una macchina fisica?
+?
+Operazioni aritmetico-logiche, operazioni su stringhe di bit, lettura e scrittura sui registri e operazioni I/O 
+
+
+Cosa dice il teorema di Jacopini-Bohm?
+?
+Il teorema afferma che un linguaggio dotato di costrutti `if-then-else`, `while` e composizione sequenziale è definibile come Turing-completo 
+
+
+Perché il Teorema di Jacopini-Bohm è interessante?
+?
+Perché grazie a questo si è diffusa l'usanza di creare linguaggi con operatori ben strutturati e che quindi non sono necessari i costrutti di salto arbitrario come i `goto` per avere la piena capacità computazionale 
+
+
+Condizione necessaria e sufficiente per avere una grammatica di classe LL(1)
+?
+Una grammatica Libera $G$ è $LL(1)$ se e solo se per ogni coppia di produzioni distinte con stessa testa $A\to \alpha | \beta$ si ha che:
+$First(\alpha)\cap First(\beta)=\emptyset$ 
+$\epsilon \in First(\alpha) \implies First(\beta)\cap Follow(A)= \emptyset$
+$\epsilon \in First(\beta) \implies First(\alpha)\cap Follow(A)= \emptyset$
+
+
+Com'è fatta una tabella di parsing $LL(1)$?
+è una matrice $M$ avente come righe i simboli non-terminali, mentre le colonne sono i simboli terminali insieme al simbolo ${\$}$. 
+
+
+Come si riempie una tabella di parsing $LL(1)$?
+?
+Per ogni terminale $a \in T: a\in First(\alpha)$ si inserisce la produzione $A\to \alpha$ nella casella $M[A, a]$
+Se $\epsilon\in First(\alpha)$ si inserisce $A\to \alpha$ in tutte le caselle $M[A, x]$ per ogni $x\in Follow(A)$ 
+
+
+Esempio di una grammatica $LL(2)$ ma non $LL(1)$
+?
+$G\to aSb \ | \ ab$ si applica il teorema per i linguaggi $LL(1)$ e si nota come $First(aSb) \cap First(ab)=\{a\}\cap \{a\}=\{a\}\ne \emptyset$ quindi non è $LL(1)$ 
+per verificare se è $LL(2)$ si guardano i primi 2 simboli ovvero $First_{2}(aSb)\cap First(ab)=\{aa\}\cap \{ab\}=\emptyset$ quindi è $LL(2)$ 
+
+
+Cosa indica il 2 in $LL(2)$?
+? 
+Indica il numero di simboli di look-ahead ovvero quanti simboli oltre all'input il parser guarda per decidere deterministicamente la produzione da applicare.
+
+
+Che cos'è YACC?
+?
+YACC è un generatore di analizzatori sintattici che automatizza le tecniche di bottom-up parsing  
+
+# Modulo 2
+Che cos'è la programmazione strutturata?
+?
+Principio secondo il cui bisogna utilizzare solo operatori ben strutturati la cui semantica si può definire localmente guardando solo i propri argomenti 
+
 # Modulo 3

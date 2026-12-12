@@ -19,7 +19,7 @@ data: "`2024-10-05 20:34`"
 		- $\forall \sigma\in \Sigma, \forall q \in Q,\  \exists q' \in Q: \delta(q,\sigma)=\{q'\}$ 
 			- ovvero l'insieme delle mosse possibili è sempre un singoletto.
 - # TH:
-	- Gli NFA e DFA sono equiespressivi infatti per ogni NFA è possibile costruire da esso un DFA 
+	- Gli NFA e DFA sono equi-espressivi infatti per ogni NFA è possibile costruire da esso un DFA 
 - # Dim:
 	- ## Idea:
 		- seguire contemporaneamente tutti i possibili cammini alternativi dell'NFA e ciò implica che:
