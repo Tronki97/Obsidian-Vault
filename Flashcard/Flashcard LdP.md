@@ -277,9 +277,54 @@ Che cos'è YACC?
 ?
 YACC è un generatore di analizzatori sintattici che automatizza le tecniche di bottom-up parsing  
 
+
+Qual è l'intestazione del pumping theorem?
+?
+Se L è un linguaggio libero allora $\exists N >0: \forall z\in L$ con $|z|\ge N$ si ha che 
+$\exists u,v,w,x,y$ tali che:
+$z=uvwxy$ 
+$|vx|\ge 1$
+$|vwx|\le N$ 
+$\forall k \ge 0$ si ha che $uv^{k}wx^{k}y\in L$
+
+
+Quali sono le proprietà di chiusura dei linguaggi liberi?
+?
+Le proprietà sono Unione, concatenazione e ripetizione 
+
+
+Come si dimostra la chiusura per unione, concatenazione, ripetizione per i linguaggi liberi?
+?
+siano $G_{1}=(NT_{1}, T_{1}, R_{1}, S_{1})$ e $G_{2}=(NT_{2}, T_{2}, R_{2},S_{2})$ le grammatiche che generano rispettivamente $L_{1}$ e $L_{2}$ si ha che $L_{1} \cup L_{2}$ è anch'esso libero perché si può costruire la grammatica $G=(NT_{1}\cup NT_{2}\cup \{S\}, T_{1}\cup T_{2}, R_{1} \cup R_{2} \cup \{S\to S_{1} \ |\  S_{2}\}, S)$ tale che $L(G)=L_{1}\cup L_{2}$; Per la concatenazione è molto simile solo che si all'insieme di produzioni $R_{1}$ e $R_{2}$ si unisce $\{S\to S_{1}S_{2}\}$; Infine per ripetizione $(L_{1})^{*}$ si costruisce la grammatica $G=(NT_{1} \cup \{S\}, T_{1}), R_{1}\cup \{S\to \epsilon|S_{1}S\}, S)$ in questo modo $L(G)=(L_{1})^{*}$
+
+
+I linguaggi liberi sono chiusi per complementazione? Dimostralo
+?
+Non sono chiusi per complementazione; assumo per assurdo lo siano quindi sapendo che sono chiusi per unione e usando De Morgan risulterebbe che $L_{1}\cap L_{2}=\overline{\overline{L_{1}}\cup \overline{L_{2}}}$ sia anch'esso libero ma ciò non è possibile in quanto i linguaggi liberi non sono chiusi per intersezione. Risultando quindi in un assurdo.
+
+
+Qual è la sintassi delle espressioni regolari?
+?
+Si fissa per prima cosa un alfabeto finito $A=\{a_{1},...,a_{n}\}$ e poi si definisce $A^{*}$ come insieme di tutte le stringhe componibili con i simboli dell'alfabeto $A^{*} = \bigcup_{n\ge 0} A^{n}$ con $A^{0}={\epsilon}$, $A^{1}$ tutte le stringhe di lunghezza 1 quindi la sintassi delle espressioni regolari sull'alfabeto $A$ è definita dalla grammatica: 
+$r::=\emptyset \ | \ \epsilon\ |\ a\ |\ r \cdot r \ |\ (r\ |\ r)\ | r^{*}$
+
+
+Come cambia l'analisi per grammatiche $LR(1)$ da quella per grammatiche $SLR(1)$ nella risoluzione dei conflitti sui reduce?
+?
+per le grammatiche SLR(1) si usa un approccio basato sui follow del non-terminale, mentre per le grammatiche $LR(1)$ si usano i simboli di look-ahead dell'item LR(1) 
+
+
 # Modulo 2
 Che cos'è la programmazione strutturata?
 ?
 Principio secondo il cui bisogna utilizzare solo operatori ben strutturati la cui semantica si può definire localmente guardando solo i propri argomenti 
 
 # Modulo 3
+Perché i metodi statici definiti in una classe non prendono parte al dispatch dinamico?
+?
+Siccome non agiscono sullo stato dell'oggetto corrente il legame tra il metodo e l'implementazione viene risolto in fase di compilazione, e siccome il dispatch dinamico usa un puntatore all'oggetto della classe per fare dispatch dei metodi esso non potrà puntare a quelli statici in quanto non appartengono all'istanza della classe ma ad essa stessa.
+
+
+Perché i metodi statici definiti in una classe non possono essere oggetto di overriding nelle sottoclassi?
+?
+Siccome l'overriding di un metodo è risolto dinamicamente mentre la risoluzione del metodo statico è effettuata dal compilatore, quindi non sarà possibile fare l'overriding di un metodo statico  

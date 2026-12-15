@@ -84,8 +84,8 @@ data: "`2025-04-30 11:35`"
 		- Si possono dare maggiori libertà dalle regole ad alcuni tipi semplici, come gli [[Tipi base#^61fce8|intero]], float e i [[Tipi base#^902161|carattere]] 
 		- Si possono fornire _tipi speciali di puntatore con reference counter_ consentendo ai valori di _avere più proprietari_ 
 			- ![[Pasted image 20250827190059.png]]
-			- Ogni puntatore si riferisce allo stesso blocco di memoria, si applicano le stesse regole di _ownership_, quindi aumento e diminuzione del _reference counter_ e l'eventuale deallocazione
-			- Rimane il problema del non poter deallocare strutture ricorsive, infatti in Rust tali situazioni sono esplicite e rare, non potendo creare un ciclo senza che un valore più vecchio punti ad uno più recente rendendo quello più vecchio _mutabile_. 
+			- Ogni puntatore si riferisce allo stesso blocco di memoria, si applicano le stesse regole di _ownership_, quindi aumento e diminuzione del _reference counter_ e l'eventuale de-allocazione
+			- Rimane il problema del non poter de-allocare strutture ricorsive, infatti in Rust tali situazioni sono esplicite e rare, non potendo creare un ciclo senza che un valore più vecchio punti ad uno più recente rendendo quello più vecchio _mutabile_. 
 			- Per questo motivo i _puntatori Rc mantengono immutabili i loro referenti_ 
 		- Si può _prendere in prestito un riferimento_ a un valore, limitando i riferimenti a valori non proprietari con durata limitata.
 			- _i riferimenti non devono mai vivere più a lungo dei loro riferiti_

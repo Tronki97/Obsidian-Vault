@@ -9,6 +9,7 @@ aliases:
   - passaggio per risultato
   - deep binding
   - shallow binding
+  - passaggio per nome
 data: "`2025-03-12 11:14`"
 ---
 - # Astrazione sul controllo:

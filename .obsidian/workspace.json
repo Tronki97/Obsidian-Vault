@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Flashcard/Flashcard LdP.md",
+                "file": "Homepage.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,16 +28,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Flashcard LdP"
+              "title": "Homepage"
             }
           },
           {
-            "id": "08330d79b12e6ca8",
+            "id": "03107f48705f9d6e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/(LLD) Linguaggi liberi deterministici/Proprietà linguaggi liberi deterministici.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Tipi polimorfi.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,16 +52,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Proprietà linguaggi liberi deterministici"
+              "title": "Tipi polimorfi"
             }
           },
           {
-            "id": "e25f1d977ad5299b",
+            "id": "e96994aabba7aecd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser bottom-up.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Proprietà algoritmiche dei linguaggi regolari.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,11 +76,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Parser bottom-up"
+              "title": "Proprietà algoritmiche dei linguaggi regolari"
             }
           },
           {
-            "id": "f890559d3b3a97ab",
+            "id": "14c86be1c17edb2c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -104,12 +104,12 @@
             }
           },
           {
-            "id": "3b743f123a2d524b",
+            "id": "d4c1669efdb5ec6c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Generatori di analizzatori sintattici.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser Top-down.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -124,16 +124,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Generatori di analizzatori sintattici"
+              "title": "Parser Top-down"
             }
           },
           {
-            "id": "0ab5b6224edf19cf",
+            "id": "e1548c697f756ee6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo2/Memoria.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo2/Regole di Scope.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -148,16 +148,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Memoria"
+              "title": "Regole di Scope"
             }
           },
           {
-            "id": "267c1333ef3f6bc3",
+            "id": "b0b674912b822b66",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Fondamenti di contabilità/Fondamenti di calcolabilità.md",
+                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo3/algebra dei tipi.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -172,59 +172,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Fondamenti di calcolabilità"
-            }
-          },
-          {
-            "id": "c60b6bb1f864d56f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/MA, interpreti compilatori/Linguaggio macchina.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Linguaggio macchina"
-            }
-          },
-          {
-            "id": "b8c0889592761087",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2-Secondo Anno/Linguaggi di Programmazione/modulo1/MA, interpreti compilatori/Compilatore.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Compilatore"
+              "title": "algebra dei tipi"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -279,8 +231,7 @@
               "title": "Segnalibri"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -478,32 +429,32 @@
   },
   "active": "e685526dce0dc2c7",
   "lastOpenFiles": [
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Classificazione di Chomsky.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Generatori di analizzatori sintattici.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Automi finiti deterministici.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo2/Regole di Scope.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser bottom-up.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/(LLD) Linguaggi liberi deterministici/Proprietà linguaggi liberi deterministici.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Grammatica LL(k).md",
-    "Flashcard/Flashcard LdP.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Fondamenti di contabilità/Fondamenti di calcolabilità.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/MA, interpreti compilatori/Linguaggio macchina.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/MA, interpreti compilatori/Compilatore.md",
-    "Homepage.md",
-    "Tesi/Tesi.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Pumping Theorem.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Proprietà di chiusura dei linguaggi liberi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser Top-down.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Automi finiti deterministici.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Proprietà algoritmiche dei linguaggi regolari.md",
-    "3-Terzo anno/Informatica teorica/Calcolabilità/Halting problem.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi regolari/Grammatiche regolari.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Definire finitamente un linguaggio/Grammatica.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica delle espressioni booleane.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica dei comandi.md",
-    "0-Mostarda/Secondo Anno/Linguaggi di Programmazione.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica operazionale strutturata.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Tipo dato astratto.md",
     "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Tipi polimorfi.md",
-    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/(LLD) Linguaggi liberi deterministici/Semplificare le Grammatiche.md",
+    "linguaggi regol.md",
+    "Homepage.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Parser bottom-up.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Pumping Theorem.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Grammatica LL(k).md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Automi a Pila (PDA).md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/(LLD) Linguaggi liberi deterministici/Linguaggio libero deterministico.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/(LLD) Linguaggi liberi deterministici/PDA deterministico.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica delle espressioni aritmetiche.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica dei comandi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Parser/Generatori di analizzatori sintattici.md",
+    "Flashcard/Flashcard LdP.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Tipo dato astratto.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Classificazione di Chomsky.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo3/Sicurezza della memoria.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo2/Sottoprogrammi.md",
+    "0-Mostarda/Secondo Anno/Linguaggi di Programmazione.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Linguaggi liberi/Proprietà di chiusura dei linguaggi liberi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Errori dinamici.md",
+    "0-Mostarda/Secondo Anno/Sistemi Operativi.md",
+    "2-Secondo Anno/Linguaggi di Programmazione/modulo1/Semantica operazionale strutturata/Semantica operazionale strutturata.md",
     "Tesi",
     "Tirocinio/produzione/Pasted image 20261019170710.png",
     "Tirocinio/produzione/Risultato_trammel_zach.png",
